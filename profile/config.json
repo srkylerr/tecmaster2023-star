@@ -1,0 +1,22 @@
+{
+  "username": "tecmaster2023-star",
+  "name": "MARK",
+  "role": "Fundador da Tappo e desenvolvedor full stack",
+  "location": "Brasil",
+  "about": [
+    { "msg": "feat: CloudyX CRM, CRM open source com agentes de IA no WhatsApp", "date": "nov 2026" },
+    { "msg": "feat: Tappo Streaming, app Flutter para celular e TV", "date": "out 2026" },
+    { "msg": "init: Tappo, automação de atendimento e vendas no WhatsApp", "date": "out 2026" },
+    { "msg": "init: primeiros commits no GitHub", "date": "nov 2025" }
+  ],
+  "stack": ["typescript", "javascript", "dart", "flutter", "nodedotjs", "postgresql", "docker", "gnubash", "html5", "css", "git", "githubactions"],
+  "projects": [
+    { "repo": "cloudyx-crm", "desc": "CRM open source com agentes de IA que atendem, qualificam e vendem no WhatsApp, rodando no seu servidor.", "lang": "TypeScript", "tags": ["crm", "whatsapp", "ia"] },
+    { "repo": "tappo_streaming", "desc": "App de streaming em Flutter, com uma base de código para Android, iOS, Android TV e tvOS.", "lang": "Dart", "tags": ["flutter", "mobile", "tv"] }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/tecmaster2023-star" },
+    { "label": "Tappo", "icon": "globe", "url": "https://tappo.tech" },
+    { "label": "E-mail", "icon": "mail", "url": "mailto:contato@tappo.tech" }
+  ]
+}
