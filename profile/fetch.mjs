@@ -28,7 +28,7 @@ const res = await fetch('https://api.github.com/graphql', {
   headers: { Authorization: `bearer ${token}`, 'Content-Type': 'application/json', 'User-Agent': 'profile-cards' },
   body: JSON.stringify({ query, variables: { login: cfg.username } })
 });
-const json = await res.json();feat: adiciona fetch.mjs que busca os dados reais do GitHub
+const json = await res.json();
 if (!res.ok || json.errors || !json.data?.user) {
   console.log('Falha ao buscar dados, usando exemplo:', JSON.stringify(json.errors || res.status));
   process.exit(0);
